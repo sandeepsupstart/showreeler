@@ -2,8 +2,8 @@
 
 **Showreeler is a free skill that lets Claude make a finished demo video of your product.** You say who it's for. Claude writes the script, records the voiceover, films your product in a real browser, edits it, then watches and listens to the result to check it. No video editor, and your footage stays on your computer.
 
-<p align="center"><a href="docs/sample.mp4"><img src="docs/sample.gif" alt="Part of the sample video" width="720"></a><br>
-<a href="docs/sample.mp4"><b>Watch the sample with sound (MP4)</b></a>. Claude made it with this skill. The product in it, Tidewell, is made up.</p>
+<p align="center"><a href="https://github.com/visheshsachdev01/showreeler/raw/main/docs/sample.mp4"><img src="docs/sample.gif" alt="Part of the sample video" width="720"></a><br>
+<a href="https://github.com/visheshsachdev01/showreeler/raw/main/docs/sample.mp4"><b>Download the sample with sound (MP4, 50 seconds, 1.7 MB)</b></a>. Claude made it with this skill. The product in it, Tidewell, is made up.</p>
 
 ## What it makes
 
