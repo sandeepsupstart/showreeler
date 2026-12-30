@@ -1,0 +1,16 @@
+torch==2.8.0
+kokoro==0.9.4
+soundfile
+numpy
+faster-whisper
+playwright
+rapidocr-onnxruntime
+pillow
+python-docx
+python-pptx
+pypdfium2
+opencv-python
+spacy==3.8.21
+misaki[ja,zh]==0.9.4
+unidic-lite==1.0.8
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

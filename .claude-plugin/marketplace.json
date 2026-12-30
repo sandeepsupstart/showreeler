@@ -1,0 +1,8 @@
+{
+  "name": "showreeler",
+  "description": "Product demo videos, made by Claude.",
+  "owner": { "name": "visheshsachdev01" },
+  "plugins": [
+    { "name": "showreeler", "source": "./", "description": "Product demo videos, made by Claude: script, voice, filming, editing and checking, plus guides, translations and walkthroughs." }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Tidewell short demo",
+  "audience": "customers",
+  "base_url": "http://127.0.0.1:8899",
+  "brand": { "background": "#101828", "panel": "#1D2939", "accent": "#5B9DFF", "url": "tidewell.example" },
+  "voice": { "engine": "kokoro", "name": "af_heart", "lang": "a", "speed": 0.95, "say": { "Tidewell": "tˈIdwˌɛl" } },
+  "privacy": {
+    "replace": [["dana\\.fox@tidewell\\.example", "Store manager"]],
+    "blur": ["Confidential Client"],
+    "watch": ["dana"],
+    "failed": []
+  },
+  "sections": [
+    { "title": "Opening", "shots": [
+      { "id": "1.1", "say": "Every morning, a small wholesaler asks the same question. What needs me today?", "card": { "type": "title", "title": "Tidewell", "eyebrow": "Know what needs you today" } },
+      { "id": "1.2", "say": "This is Tidewell. The home page opens with late orders, because those can't wait. Further down, it shows which suppliers have confirmed.", "callout": "What needs you, first",
+        "steps": [ { "goto": "/" }, { "at": "late orders", "zoom": "Late orders" }, { "at": "Further down", "zoom_out": true }, { "scroll_to": "Suppliers" } ] }
+    ] },
+    { "title": "From alert to action", "shots": [
+      { "id": "2.1", "say": "Open Orders, and the late one is at the top, with a reminder ready to go.", "callout": "One click from the problem",
+        "steps": [ { "goto": "/" }, { "click": "Orders" }, { "at": "reminder", "hover": "Send reminder" } ] },
+      { "id": "2.2", "say": "So the day goes in three steps. See it, open it, fix it.", "card": { "type": "flow", "title": "Your morning in three steps", "items": [ { "title": "See it", "cue": "See it" }, { "title": "Open it", "cue": "open it" }, { "title": "Fix it", "cue": "fix it" } ] } },
+      { "id": "2.3", "say": "Try it with your own orders this week.", "card": { "type": "end", "title": "Tidewell", "eyebrow": "Start with your own orders" } }
+    ] }
+  ]
+}

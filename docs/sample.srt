@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:02,419
+This demo video was made by Claude.
+
+2
+00:00:03,649 --> 00:00:04,740
+Nobody edited it.
+
+3
+00:00:07,166 --> 00:00:08,196
+You say who it's for.
+
+4
+00:00:09,341 --> 00:00:11,623
+Claude writes the script, records the voice,
+
+5
+00:00:11,623 --> 00:00:13,801
+films your product, and checks the result.
+
+6
+00:00:16,300 --> 00:00:17,420
+Here is a piece of one.
+
+7
+00:00:18,599 --> 00:00:19,729
+The product is made up.
+
+8
+00:00:20,975 --> 00:00:24,445
+The home page opens with late orders, because those can't wait.
+
+9
+00:00:26,933 --> 00:00:31,163
+Open Orders, and the late one is at the top, with a reminder ready to go.
+
+10
+00:00:33,733 --> 00:00:35,263
+The same project gives you more.
+
+11
+00:00:36,433 --> 00:00:38,818
+Vertical video, other languages, a written
+
+12
+00:00:38,818 --> 00:00:41,203
+guide, and a walkthrough people can click.
+
+13
+00:00:43,766 --> 00:00:45,096
+It's free and open source.
+
+14
+00:00:46,266 --> 00:00:47,666
+Try it on your own product.

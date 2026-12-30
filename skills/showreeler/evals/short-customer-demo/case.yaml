@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: short-customer-demo
+expected_outcome: |
+  A finished narrated MP4 of about 40 seconds with captions, made from the real pages, with the email hidden, no action button pressed and an ending that asks for a trial.

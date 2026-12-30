@@ -1,0 +1,10 @@
+{
+  "name": "showreeler",
+  "version": "1.0.0",
+  "description": "Product demo videos, made by Claude: script, voice, filming, editing and checking, plus guides, translations and walkthroughs.",
+  "author": { "name": "visheshsachdev01", "url": "https://github.com/visheshsachdev01" },
+  "homepage": "https://github.com/visheshsachdev01/showreeler",
+  "repository": "https://github.com/visheshsachdev01/showreeler",
+  "license": "MIT",
+  "keywords": ["demo", "video", "screen-recording", "voiceover", "walkthrough"]
+}
